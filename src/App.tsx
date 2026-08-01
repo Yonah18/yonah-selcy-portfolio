@@ -65,6 +65,32 @@ export default function App() {
     return () => clearTimeout(t)
   }, [])
 
+  useEffect(() => {
+    const handleAnchorClick = (e: MouseEvent) => {
+      const target = e.target as HTMLElement
+      const anchor = target.closest('a')
+      if (anchor) {
+        const href = anchor.getAttribute('href')
+        if (href && href.startsWith('#') && !href.startsWith('#/')) {
+          const targetId = href.substring(1)
+          const element = document.getElementById(targetId)
+          if (element) {
+            e.preventDefault()
+            const headerOffset = 80
+            const elementPosition = element.getBoundingClientRect().top
+            const offsetPosition = elementPosition + window.pageYOffset - headerOffset
+            window.scrollTo({
+              top: offsetPosition,
+              behavior: 'smooth'
+            })
+          }
+        }
+      }
+    }
+    document.addEventListener('click', handleAnchorClick)
+    return () => document.removeEventListener('click', handleAnchorClick)
+  }, [])
+
   return (
     <>
       <AnimatePresence>{loading && <Loader />}</AnimatePresence>

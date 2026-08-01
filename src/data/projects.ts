@@ -29,9 +29,9 @@ export const projectsData: Project[] = [
       "Automated contract generation with downloadable PDF export",
       "Full-stack end-to-end document review workflow"
     ],
-    image: "/images/projects/laccis.png",
+    image: import.meta.env.BASE_URL + "images/projects/laccis.png",
     gallery: [
-      "/images/projects/laccis.png"
+      import.meta.env.BASE_URL + "images/projects/laccis.png"
     ],
     github: "https://github.com/Riyaz2815-Mohammed/LACCIS.git",
     status: "Completed",
@@ -50,9 +50,9 @@ export const projectsData: Project[] = [
       "Interactive drill-through by category, store & location",
       "SQL query pipeline for automated data cleaning & transformation"
     ],
-    image: "/images/projects/kpn-sales.png",
+    image: import.meta.env.BASE_URL + "images/projects/kpn-sales.png",
     gallery: [
-      "/images/projects/kpn-sales.png"
+      import.meta.env.BASE_URL + "images/projects/kpn-sales.png"
     ],
     github: "https://github.com/yonahselcy",
     status: "Completed",
@@ -72,9 +72,9 @@ export const projectsData: Project[] = [
       "Interactive visual sentiment distribution analytics",
       "Feature feedback extraction & topic modeling"
     ],
-    image: "/images/projects/review-analyzer.png",
+    image: import.meta.env.BASE_URL + "images/projects/review-analyzer.png",
     gallery: [
-      "/images/projects/review-analyzer.png"
+      import.meta.env.BASE_URL + "images/projects/review-analyzer.png"
     ],
     github: "https://github.com/yonahselcy",
     status: "Completed",

@@ -42,8 +42,8 @@ export const profileData: ProfileData = {
   github: "https://github.com/Yonah18",
   leetcode: "https://leetcode.com/u/yonah_selcy/",
   hackerrank: "https://www.hackerrank.com/profile/yonahselcy4",
-  profilePicture: "/images/profile/profile.jpg",
-  resumeFile: "/images/resume/resume.pdf",
+  profilePicture: import.meta.env.BASE_URL + "images/profile/profile.jpg",
+  resumeFile: import.meta.env.BASE_URL + "images/resume/resume.pdf",
   currentFocus: [
     "Building LLM-integrated automation pipelines & agentic tools",
     "Advanced Full-Stack Engineering with React, TypeScript & Node.js/FastAPI",
