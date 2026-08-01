@@ -1,0 +1,30 @@
+[
+  {
+    "id": "exp1",
+    "role": "Data Analyst Intern",
+    "company": "Bluekode Consulting",
+    "location": "Coimbatore",
+    "duration": "Apr 2026 – May 2026",
+    "responsibilities": [
+      "Analyzed datasets using Excel, SQL, and Power BI to generate business insights.",
+      "Developed interactive dashboards and visual reports for data-driven decision-making.",
+      "Performed data cleaning, transformation, and SQL-based analysis to ensure data accuracy and quality.",
+      "Collaborated with teams to deliver analytical solutions aligned with business requirements."
+    ],
+    "technologies": ["Excel", "SQL", "Power BI"]
+  },
+  {
+    "id": "exp2",
+    "role": "Full Stack Developer Intern",
+    "company": "The Yellow Network",
+    "location": "Coimbatore",
+    "duration": "Dec 2025 – Apr 2026",
+    "responsibilities": [
+      "Worked on developing AI-driven automation solutions and backend functionalities for real-world applications.",
+      "Contributed to database schema design, API integration, and workflow automation using Python and FastAPI.",
+      "Assisted in building intelligent document processing and analysis systems.",
+      "Collaborated with team members to improve system efficiency, debugging, and feature implementation."
+    ],
+    "technologies": ["Python", "FastAPI", "REST APIs", "SQL"]
+  }
+]

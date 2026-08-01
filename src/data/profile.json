@@ -1,0 +1,21 @@
+{
+  "name": "Yonah Selcy A",
+  "roles": ["Software Developer", "AI Engineer", "Data Analyst", "Computer Science Engineer"],
+  "tagline": "Full-Stack Developer & Data/AI enthusiast, building intelligent, scalable applications from clean UI to LLM-powered backends.",
+  "summary": "Computer Science Engineering student with hands-on experience across full-stack development, data analytics, and applied AI/NLP. Skilled in building end-to-end systems — from Power BI dashboards that surface business insight to LLM-integrated platforms that automate real workflows. Comfortable moving between backend architecture (FastAPI, Node.js), data tooling (SQL, Power BI, Excel) and modern frontend engineering (React).",
+  "objective": "To contribute as a software engineer on products that combine clean engineering with practical AI — while continuing to grow across full-stack development, data analytics, and applied machine learning.",
+  "email": "yonahselcy4@gmail.com",
+  "phone": "+91 9944768366",
+  "location": "Coimbatore, Tamil Nadu, India",
+  "linkedin": "https://linkedin.com/in/yonahselcy",
+  "github": "https://github.com/yonahselcy",
+  "leetcode": "https://leetcode.com/yonahselcy",
+  "hackerrank": "https://hackerrank.com/yonahselcy",
+  "resumeFile": "/resume.pdf",
+  "stats": {
+    "experienceYears": 1,
+    "projectsCount": 6,
+    "certificationsCount": 4,
+    "cgpa": 7.4
+  }
+}

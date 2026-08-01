@@ -1,0 +1,6 @@
+[
+  { "id": "c1", "title": "NPTEL Certification", "organization": "NPTEL", "issueDate": "2025", "credentialId": "Update in certifications.json", "category": "Programming", "image": "/certs/nptel.png", "verifyUrl": "" },
+  { "id": "c2", "title": "Power BI Certification", "organization": "Update issuer", "issueDate": "2026", "credentialId": "Update in certifications.json", "category": "Analytics", "image": "/certs/powerbi.png", "verifyUrl": "" },
+  { "id": "c3", "title": "Python for Data Science", "organization": "Update issuer", "issueDate": "2025", "credentialId": "Update in certifications.json", "category": "AI", "image": "/certs/python-ds.png", "verifyUrl": "" },
+  { "id": "c4", "title": "Full Stack Web Development", "organization": "Update issuer", "issueDate": "2025", "credentialId": "Update in certifications.json", "category": "Web Development", "image": "/certs/fullstack.png", "verifyUrl": "" }
+]

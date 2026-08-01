@@ -1,0 +1,6 @@
+[
+  { "id": "a1", "title": "Joint Secretary – CSE Association, GCT", "category": "Leadership", "duration": "Feb 2024 – Present", "description": "Organized departmental events and coordinated inter-student initiatives; managed logistics for technical programs." },
+  { "id": "a2", "title": "Editor – Rotaract Club of GCT", "category": "Leadership", "duration": "Jul 2025 – Jun 2026", "description": "Curated and edited content for club events, newsletters, and activity reports; strengthened data storytelling and communication skills." },
+  { "id": "a3", "title": "Session Coordinator – Literary & Debating Society, GCT", "category": "Public Speaking", "duration": "Mar 2026 – Present", "description": "Organized and conducted literary and debate sessions; managed scheduling and smooth execution across multiple concurrent events." },
+  { "id": "a4", "title": "NPTEL Workshop Completion", "category": "Workshops", "duration": "2025", "description": "Completed an NPTEL workshop; update details in achievements.json." }
+]

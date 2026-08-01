@@ -1,0 +1,74 @@
+[
+  {
+    "id": "p1",
+    "title": "Legal Contract Automation System (LACCIS)",
+    "category": "AI",
+    "description": "AI-powered platform that automates legal contract drafting, clause generation, and document review end-to-end.",
+    "longDescription": "Integrated Mistral AI (LLM) for intelligent text generation and applied Sentence-BERT for semantic similarity search and clause retrieval, demonstrating a full NLP-based analytical pipeline. Reduced manual document preparation effort significantly through automated, web-based workflows with downloadable outputs.",
+    "techStack": ["Python", "Mistral AI", "Sentence-BERT", "FastAPI", "LLM"],
+    "features": ["Automated clause generation", "Semantic clause retrieval", "Downloadable contract drafts", "End-to-end review workflow"],
+    "image": "/projects/laccis.png",
+    "github": "https://github.com/Riyaz2815-Mohammed/LACCIS.git",
+    "demo": ""
+  },
+  {
+    "id": "p2",
+    "title": "KPN Sales and Performance Analysis",
+    "category": "Data Analytics",
+    "description": "Interactive sales analytics dashboard visualizing product, brand, and category performance.",
+    "longDescription": "Designed KPI metrics and DAX measures to track sales value and quantity sold, and generated actionable insights by identifying sales trends and top-performing products across multiple locations.",
+    "techStack": ["Power BI", "Excel", "DAX"],
+    "features": ["KPI tracking", "DAX measures", "Trend analysis", "Multi-location breakdown"],
+    "image": "/projects/kpn-sales.png",
+    "github": "",
+    "demo": ""
+  },
+  {
+    "id": "p3",
+    "title": "AI Product Review Analyzer",
+    "category": "AI",
+    "description": "NLP pipeline that classifies and summarizes product reviews to surface sentiment and key themes.",
+    "longDescription": "Update this description in projects.json with the full details of your Product Review Analyzer project.",
+    "techStack": ["Python", "NLP", "spaCy"],
+    "features": ["Sentiment classification", "Review summarization", "Theme extraction"],
+    "image": "/projects/review-analyzer.png",
+    "github": "",
+    "demo": ""
+  },
+  {
+    "id": "p4",
+    "title": "Mood Based Song Recommendation",
+    "category": "Machine Learning",
+    "description": "Recommends songs based on detected user mood using ML-based classification.",
+    "longDescription": "Update this description in projects.json with the full details of your Mood-Based Song Recommendation project.",
+    "techStack": ["Python", "Machine Learning"],
+    "features": ["Mood detection", "Personalized recommendations"],
+    "image": "/projects/mood-songs.png",
+    "github": "",
+    "demo": ""
+  },
+  {
+    "id": "p5",
+    "title": "HR Analytics Dashboard",
+    "category": "Data Analytics",
+    "description": "Dashboard surfacing attrition, headcount, and performance metrics for HR decision-making.",
+    "longDescription": "Update this description in projects.json with the full details of your HR Analytics Dashboard project.",
+    "techStack": ["Power BI", "Excel"],
+    "features": ["Attrition analysis", "Headcount tracking", "Performance metrics"],
+    "image": "/projects/hr-analytics.png",
+    "github": "",
+    "demo": ""
+  },
+  {
+    "id": "p6",
+    "title": "Attendance Dashboard",
+    "category": "Data Analytics",
+    "description": "Dashboard tracking attendance trends and patterns across departments.",
+    "longDescription": "Update this description in projects.json with the full details of your Attendance Dashboard project.",
+    "techStack": ["Power BI", "Excel"],
+    "features": ["Attendance trends", "Department breakdown"],
+    "image": "/projects/attendance.png",
+    "github": "",
+    "demo": ""
+  }
+]

@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-body bg-bg-light text-slate-800 dark:bg-bg-dark dark:text-slate-100 transition-colors duration-300;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Poppins', sans-serif;
+}
+
+::selection {
+  background: #E2603A;
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #E2603A, #C04B2A);
+  border-radius: 8px;
+}
+
+/* Glassmorphism utility */
+.glass {
+  @apply backdrop-blur-xl bg-white/60 dark:bg-white/5 border border-white/30 dark:border-white/10 shadow-glass;
+}
+
+.section-container {
+  @apply max-w-6xl mx-auto px-6 md:px-10 py-24;
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-grad-primary;
+}
+
+:focus-visible {
+  outline: 2px solid #E2603A;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
