@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { label: 'Projects', href: '#projects' },
   { label: 'Certificates', href: '#certificates' },
   { label: 'Coding Profiles', href: '#profiles' },
+  { label: 'Cursor Arena', href: '#playground' },
   { label: 'Contact', href: '#contact' },
 ]
 

@@ -17,6 +17,8 @@ import Contact from './components/Contact'
 import Footer from './components/Footer'
 import NotFound from './pages/NotFound'
 import AnimatedCursor from './components/AnimatedCursor'
+import CursorPlayground from './components/CursorPlayground'
+import BackgroundBlobs from './components/BackgroundBlobs'
 
 function Loader() {
   return (
@@ -49,6 +51,7 @@ function Home() {
         <Certifications />
         <Achievements />
         <CodingProfiles />
+        <CursorPlayground />
         <Contact />
       </main>
       <Footer />
@@ -94,6 +97,8 @@ export default function App() {
   return (
     <>
       <AnimatePresence>{loading && <Loader />}</AnimatePresence>
+      <BackgroundBlobs />
+      <AnimatedCursor />
       <ScrollProgress />
       <Routes>
         <Route path="/" element={<Home />} />
